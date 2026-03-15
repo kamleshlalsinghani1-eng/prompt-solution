@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prompt Solution | Panasonic FZ‑55 Rugged Laptop</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Poppins',sans-serif;background:#f4f6fb;color:#333}.header{background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);color:#fff;padding:40px 20px;text-align:center} .header h1{margin:0;font-size:36px}
+
+.container{max-width:1100px;margin:auto;padding:30px 20px}
+
+.hero{background:#fff;border-radius:14px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:30px;box-shadow:0 15px 35px rgba(0,0,0,0.08)}
+
+.slider{position:relative;background:#eef2f7;border-radius:10px;height:300px;display:flex;align-items:center;justify-content:center;overflow:hidden} .slider img{width:100%;height:100%;object-fit:contain}
+
+.slide-btn{position:absolute;top:50%;transform:translateY(-50%);background:#000;color:#fff;border:none;padding:8px 12px;cursor:pointer} .prev{left:10px} .next{right:10px}
+
+.title{font-size:32px;margin-bottom:10px} .price{font-size:28px;color:#e63946;font-weight:600;margin-bottom:20px} .features{padding-left:18px;margin-bottom:25px} .features li{margin:10px 0}
+
+.whatsapp-btn{display:inline-block;background:#25D366;color:#fff;padding:14px 24px;border-radius:8px;text-decoration:none;font-weight:600;margin-bottom:20px}
+
+.form-box{background:#fff;border-radius:14px;padding:30px;margin-top:30px;box-shadow:0 10px 30px rgba(0,0,0,0.08)} input,textarea{width:100%;padding:14px;margin:10px 0;border-radius:8px;border:1px solid #dcdcdc;font-family:'Poppins'} button{width:100%;background:#2c5364;color:white;padding:14px;border:none;border-radius:8px;font-size:16px;font-weight:600;cursor:pointer} button:hover{opacity:0.9}
+
+.badges{display:flex;gap:15px;margin-top:15px;flex-wrap:wrap} .badge{background:#eef2ff;padding:8px 14px;border-radius:20px;font-size:13px}
+
+.footer{text-align:center;padding:30px;font-size:14px;color:#777}
+
+@media(max-width:800px){.hero{grid-template-columns:1fr}} </style>
+
+</head>
+<body><div class="header">
+<h1>Prompt Solution</h1>
+<p>Industrial & Rugged Laptop Supplier</p>
+</div><div class="container"><div class="hero"><div class="slider">
+<img id="slideImage" src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Panasonic_Toughbook.jpg" alt="Laptop">
+<button class="slide-btn prev" onclick="prevSlide()">‹</button>
+<button class="slide-btn next" onclick="nextSlide()">›</button>
+</div><div>
+<h2 class="title">Panasonic Toughbook FZ‑55</h2>
+<p class="price">₹3,00,000</p><ul class="features">
+<li>Intel Core i5 Processor</li>
+<li>8GB RAM</li>
+<li>256GB SSD Storage</li>
+<li>Fully Rugged Industrial Laptop</li>
+<li>Perfect for Field Work / Engineering</li>
+</ul><div class="badges">
+<div class="badge">Industrial Grade</div>
+<div class="badge">Shock Resistant</div>
+<div class="badge">Field Ready</div>
+</div><br><a class="whatsapp-btn" href="https://wa.me/919890936333?text=Hello%20Prompt%20Solution%2C%20I%20am%20interested%20in%20Panasonic%20FZ55%20Laptop">Chat on WhatsApp</a>
+
+</div></div><div class="form-box">
+<h3>Get Best Price / Request Quote</h3><form id="leadForm">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="tel" name="phone" placeholder="Mobile Number" required>
+<input type="email" name="email" placeholder="Email Address">
+<textarea name="message" placeholder="Your Requirement"></textarea>
+<button type="submit">Request Quote</button>
+</form><p id="formMsg" style="display:none;color:green;margin-top:10px">Thank you! We will contact you soon.</p></div></div><div class="footer">
+© 2026 Prompt Solution | All Rights Reserved
+</div><script>
+
+const images=[
+"https://upload.wikimedia.org/wikipedia/commons/6/6e/Panasonic_Toughbook.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/3/3e/Panasonic_Toughbook_CF-31.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/0/0e/Panasonic_Toughbook_laptop.jpg"
+]
+
+let index=0
+
+function showSlide(){
+document.getElementById("slideImage").src=images[index]
+}
+
+function nextSlide(){
+index=(index+1)%images.length
+showSlide()
+}
+
+function prevSlide(){
+index=(index-1+images.length)%images.length
+showSlide()
+}
+
+setInterval(nextSlide,4000)
+
+// Simple form message
+
+document.getElementById("leadForm").addEventListener("submit",function(e){
+e.preventDefault()
+document.getElementById("formMsg").style.display="block"
+this.reset()
+})
+
+</script></body>
+</html>
